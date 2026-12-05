@@ -8,3 +8,6 @@ wc papír
 TV
 körte
 Fanta
+
+laptop
+pc
